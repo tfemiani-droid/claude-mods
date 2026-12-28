@@ -1,0 +1,12 @@
+{
+  "name": "caveman-badge",
+  "version": "0.2.0",
+  "description": "Claude Code desktop app only: shows the current caveman mode beside the message box. Requires caveman.",
+  "author": { "name": "tfemiani-droid" },
+  "homepage": "https://github.com/tfemiani-droid/claude-mods/tree/main/plugins/caveman-badge",
+  "repository": "https://github.com/tfemiani-droid/claude-mods",
+  "license": "MIT",
+  "keywords": ["caveman", "desktop", "status", "badge", "mod"],
+  "types": "./types/index.d.ts",
+  "dependencies": [{ "name": "caveman", "marketplace": "caveman" }]
+}

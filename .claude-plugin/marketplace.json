@@ -1,0 +1,13 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "tfemiani-droid" },
+  "metadata": { "description": "Small mods for Claude Code" },
+  "plugins": [
+    {
+      "name": "caveman-badge",
+      "source": "./plugins/caveman-badge",
+      "description": "Claude Code desktop app only: shows the current caveman mode beside the message box. Requires caveman."
+    }
+  ],
+  "allowCrossMarketplaceDependenciesOn": ["caveman"]
+}
