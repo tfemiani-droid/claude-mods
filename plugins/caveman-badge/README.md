@@ -9,6 +9,7 @@ This is an independent project. It is not affiliated with or endorsed by the cav
 ## Requirements
 
 - The Claude Code desktop app, in a version that supports mods. Tested with Claude Code 2.1.358 on Windows 11.
+- If you use the `claude` commands below, a recent command-line version too. It is installed separately from the desktop app, so check it with `claude --version`. Version 2.1.91 is too old: it reports a successful install, but the mod then fails to load there, and `claude plugin test` does not exist. Versions 2.1.356 and 2.1.358 work.
 - The [caveman](https://github.com/JuliusBrussee/caveman) plugin, installed and enabled. Caveman's hooks need [Node.js](https://nodejs.org/) on your `PATH`.
 
 ## Install
@@ -36,7 +37,7 @@ Restart the app after installing.
 | Commit, review, compress | `caveman:commit`, `caveman:review`, `caveman:compress` |
 | Off | nothing |
 
-The badge checks for a mode change every 2 seconds.
+The badge checks for a mode change every 2 seconds while the desktop app is attached to the session.
 
 ## How it works
 

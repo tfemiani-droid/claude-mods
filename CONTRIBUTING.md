@@ -10,7 +10,7 @@ Include your operating system, your Claude Code version, the mod's version, and 
 
 1. Each mod lives in `plugins/<name>/`.
 2. Keep a mod small: read only what it needs, and say in its README what it reads and changes.
-3. Add or update tests, then run:
+3. Add or update tests, then run these with a recent `claude` (2.1.356 and 2.1.358 work; 2.1.91 is too old):
 
    ```sh
    claude plugin validate plugins/<name>

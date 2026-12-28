@@ -1,0 +1,32 @@
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: npm install -g @anthropic-ai/claude-code@2.1.358
+      - run: claude plugin validate .
+      - name: Validate and test each mod
+        run: |
+          for mod in plugins/*/; do
+            claude plugin validate "$mod"
+            claude plugin test "$mod"
+          done
