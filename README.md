@@ -14,7 +14,7 @@ Each mod's README lists what it needs first. Then add this marketplace and insta
 
 ```sh
 claude plugin marketplace add tfemiani-droid/claude-mods
-claude plugin install <mod>@claude-mods
+claude plugin install <mod>@tfemiani-droid
 ```
 
 In the desktop app, click **+** next to the message box, then **Plugins**, **Add marketplace** (enter `tfemiani-droid/claude-mods`), then **Add plugin**.

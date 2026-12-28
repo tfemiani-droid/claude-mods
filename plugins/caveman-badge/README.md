@@ -20,7 +20,7 @@ Install caveman first. The badge will not load without it.
 claude plugin marketplace add JuliusBrussee/caveman
 claude plugin install caveman@caveman
 claude plugin marketplace add tfemiani-droid/claude-mods
-claude plugin install caveman-badge@claude-mods
+claude plugin install caveman-badge@tfemiani-droid
 ```
 
 In the desktop app, you can instead click **+** next to the message box, then **Plugins**, and add both marketplaces and plugins there.
@@ -61,7 +61,7 @@ The installer may still warn that the plugin's hook "couldn't be checked". You c
 ## Uninstall
 
 ```sh
-claude plugin uninstall caveman-badge@claude-mods
+claude plugin uninstall caveman-badge@tfemiani-droid
 ```
 
 ## Development
